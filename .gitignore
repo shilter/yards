@@ -1,0 +1,4 @@
+# Golang cache
+tmp/
+# Environment variables
+.env
